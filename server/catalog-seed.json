@@ -1,0 +1,3686 @@
+{
+  "providers": [
+    {
+      "id": "coa",
+      "name": "Coarena",
+      "prefix": "coa",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://coarena.ai/api/v1",
+      "status": "active",
+      "imageUrl": "https://coarena.ai/icon.svg",
+      "bannerUrl": "https://coarena.ai/icon.svg",
+      "officialUrl": "https://coarena.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "100mi",
+      "name": "100milionseek",
+      "prefix": "100mi",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://100milionseek.top/v1",
+      "status": "active",
+      "imageUrl": "https://100milionseek.top/favicon.svg",
+      "bannerUrl": "https://100milionseek.top/favicon.svg",
+      "officialUrl": "https://100milionseek.top/?ref=ouzfl8ts",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "qrono",
+      "name": "Qronos",
+      "prefix": "qrono",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.qronos.me/v1",
+      "status": "active",
+      "imageUrl": "https://qronos.me/images/qronos-logo.png",
+      "bannerUrl": "https://qronos.me/images/qronos-logo.png",
+      "officialUrl": "https://qronos.me/sign-up?aff=3xlq",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "night",
+      "name": "Nightrouter",
+      "prefix": "night",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.nightrouter.ai/v1",
+      "status": "active",
+      "imageUrl": "https://nightrouter.ai/brand/nr-emblem.png",
+      "bannerUrl": "https://nightrouter.ai/brand/nr-emblem.png",
+      "officialUrl": "https://nightrouter.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "freem",
+      "name": "Freemodel",
+      "prefix": "freem",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://freemodel.in/v1",
+      "status": "active",
+      "imageUrl": "https://freemodel.in/storage/branding/DrrqTKkGJxSqzx1OkHHpnY0r0tBANfxDpLR0Td0h.png",
+      "bannerUrl": "https://freemodel.in/storage/branding/DrrqTKkGJxSqzx1OkHHpnY0r0tBANfxDpLR0Td0h.png",
+      "officialUrl": "https://freemodel.in/register?ref=FM-6FC137",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "radox",
+      "name": "Radoxai",
+      "prefix": "radox",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://radoxai.com/v1",
+      "status": "active",
+      "imageUrl": "https://radoxai.com/storage/branding/pG5qDIBgc7dldFOHZuZ0q0fBwbxr111wGC3UDsS6.png?v=1791633068",
+      "bannerUrl": "https://radoxai.com/storage/branding/pG5qDIBgc7dldFOHZuZ0q0fBwbxr111wGC3UDsS6.png?v=1791633068",
+      "officialUrl": "https://radoxai.com/?ref=CCUW5FS3",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "aihub",
+      "name": "Aihubmix",
+      "prefix": "aihub",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://aihubmix.com/v1",
+      "status": "active",
+      "imageUrl": "https://mintcdn.com/aihubmix/4M5Ijn4uterRbt_v/logo/light.svg",
+      "bannerUrl": "https://mintcdn.com/aihubmix/4M5Ijn4uterRbt_v/logo/light.svg",
+      "officialUrl": "https://aihubmix.com/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "anyro",
+      "name": "Anyrouter",
+      "prefix": "anyro",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://anyrouter.dev/api/v1",
+      "status": "active",
+      "imageUrl": "https://anyrouter.dev/brand/anyrouter-logo-white.svg",
+      "bannerUrl": "https://anyrouter.dev/brand/anyrouter-logo-white.svg",
+      "officialUrl": "https://anyrouter.dev/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "apine",
+      "name": "Apinex",
+      "prefix": "apine",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.apinex.bond/v1",
+      "status": "active",
+      "imageUrl": "https://apinex.bond/brand/mark.png",
+      "bannerUrl": "https://apinex.bond/brand/mark.png",
+      "officialUrl": "https://apinex.bond/?ref=79FFLHS9",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "openl",
+      "name": "Openllm",
+      "prefix": "openl",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://www.openllm.sh/v1",
+      "status": "active",
+      "imageUrl": "https://www.openllm.sh/favicon.ico",
+      "bannerUrl": "https://www.openllm.sh/favicon.ico",
+      "officialUrl": "https://www.openllm.sh/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "nvidi",
+      "name": "Nvidia",
+      "prefix": "nvidi",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "status": "active",
+      "imageUrl": "https://build.nvidia.com/_next/image?url=%2Fnvidia-logo.png&w=300&q=75",
+      "bannerUrl": "https://build.nvidia.com/_next/image?url=%2Fnvidia-logo.png&w=300&q=75",
+      "officialUrl": "https://build.nvidia.com/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "openr",
+      "name": "OpenRouter",
+      "prefix": "openr",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "status": "active",
+      "imageUrl": "https://openrouter.ai/brand/v2/nav-lockup-sprite.png",
+      "bannerUrl": "https://openrouter.ai/brand/v2/nav-lockup-sprite.png",
+      "officialUrl": "https://openrouter.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "prefix": "groq",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "status": "active",
+      "imageUrl": "https://groq.com/favicon.svg",
+      "bannerUrl": "https://groq.com/favicon.svg",
+      "officialUrl": "https://groq.com/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "coher",
+      "name": "Cohere",
+      "prefix": "coher",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.cohere.ai/compatibility/v1",
+      "status": "active",
+      "imageUrl": "https://cohere.com/logo.svg",
+      "bannerUrl": "https://cohere.com/logo.svg",
+      "officialUrl": "https://cohere.com/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "mist",
+      "name": "Mistral AI",
+      "prefix": "mist",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.mistral.ai/v1",
+      "status": "active",
+      "imageUrl": "https://avatars.githubusercontent.com/u/132372032?s=200&v=4",
+      "bannerUrl": "https://avatars.githubusercontent.com/u/132372032?s=200&v=4",
+      "officialUrl": "https://mistral.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "openad",
+      "name": "Openadapter",
+      "prefix": "openad",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.openadapter.in/v1",
+      "status": "active",
+      "imageUrl": "https://openadapter.dev/icon.svg",
+      "bannerUrl": "https://openadapter.dev/icon.svg",
+      "officialUrl": "https://openadapter.dev/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "nara",
+      "name": "Nara",
+      "prefix": "nara",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://router.bynara.id/v1",
+      "status": "active",
+      "imageUrl": "https://bynara.id/icon.svg?icon.0d0dh6z0mllm8.svg",
+      "bannerUrl": "https://bynara.id/icon.svg?icon.0d0dh6z0mllm8.svg",
+      "officialUrl": "https://router.bynara.id/register?ref=6N7DMM39",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "agnes",
+      "name": "Agnes",
+      "prefix": "agnes",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://apihub.agnes-ai.com/v1",
+      "status": "active",
+      "imageUrl": "https://platform.agnes-ai.com/images/biglogo.svg",
+      "bannerUrl": "https://platform.agnes-ai.com/images/biglogo.svg",
+      "officialUrl": "https://platform.agnes-ai.com/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "inta",
+      "name": "Intern-ai",
+      "prefix": "inta",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://chat.intern-ai.org.cn/api/v1",
+      "status": "active",
+      "imageUrl": "https://intern-ai.org.cn/logoIcon.png",
+      "bannerUrl": "https://intern-ai.org.cn/logoIcon.png",
+      "officialUrl": "https://chat.intern-ai.org.cn/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "kenar",
+      "name": "Kenari",
+      "prefix": "kenar",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://kenari.id/v1",
+      "status": "active",
+      "imageUrl": "https://kenari.id/favicon.svg",
+      "bannerUrl": "https://kenari.id/favicon.svg",
+      "officialUrl": "https://kenari.id/code/KNR-UWKMXE",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "typho",
+      "name": "Typhoon",
+      "prefix": "typho",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.opentyphoon.ai/v1",
+      "status": "active",
+      "imageUrl": "https://opentyphoon.ai/images/logo.svg?dpl=dpl_FGLHbxdvJUu14wCPwigKWtSQvSLu",
+      "bannerUrl": "https://opentyphoon.ai/images/logo.svg?dpl=dpl_FGLHbxdvJUu14wCPwigKWtSQvSLu",
+      "officialUrl": "https://playground.opentyphoon.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "anyap",
+      "name": "Anyapi",
+      "prefix": "anyap",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.anyapi.ai/v1",
+      "status": "active",
+      "imageUrl": "https://dash.anyapi.ai/favicon.svg",
+      "bannerUrl": "https://dash.anyapi.ai/favicon.svg",
+      "officialUrl": "https://anyapi.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "orcar",
+      "name": "Orcarouter",
+      "prefix": "orcar",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.orcarouter.ai/v1",
+      "status": "active",
+      "imageUrl": "https://www.orcarouter.ai/orca-logo-classic.png",
+      "bannerUrl": "https://www.orcarouter.ai/orca-logo-classic.png",
+      "officialUrl": "https://www.orcarouter.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "reque",
+      "name": "Requesty",
+      "prefix": "reque",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://router.requesty.ai/v1",
+      "status": "active",
+      "imageUrl": "https://www.requesty.ai/_next/image?url=%2Flogo_requesty_dark.png&w=1920&q=75&dpl=dpl_ETttZFz78bsDYEXrjj5jn7LJtitk",
+      "bannerUrl": "https://www.requesty.ai/_next/image?url=%2Flogo_requesty_dark.png&w=1920&q=75&dpl=dpl_ETttZFz78bsDYEXrjj5jn7LJtitk",
+      "officialUrl": "https://app.requesty.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "bazaa",
+      "name": "Bazaarlink",
+      "prefix": "bazaa",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.bazaarlink.ai/v1",
+      "status": "active",
+      "imageUrl": "https://bazaarlink.ai/favicon.svg",
+      "bannerUrl": "https://bazaarlink.ai/favicon.svg",
+      "officialUrl": "https://bazaarlink.ai/r/QLQGYXVaKci-A7op",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "bqian",
+      "name": "Baidu Qianfan",
+      "prefix": "bqian",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://qianfan.baidubce.com/v2",
+      "status": "active",
+      "imageUrl": "https://bce.bdstatic.com/logo/logo_en@2x.png",
+      "bannerUrl": "https://bce.bdstatic.com/logo/logo_en@2x.png",
+      "officialUrl": "https://login.bce.baidu.com/?lang=en",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "hcnse",
+      "name": "Hcnsec",
+      "prefix": "hcnse",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.hcnsec.cn/v1",
+      "status": "active",
+      "imageUrl": "https://api.hcnsec.cn/ailogo.png",
+      "bannerUrl": "https://api.hcnsec.cn/ailogo.png",
+      "officialUrl": "https://api.hcnsec.cn/sign-up?aff=SfgZ",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "vycea",
+      "name": "Vyceai",
+      "prefix": "vycea",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://vyceai.com/v1",
+      "status": "active",
+      "imageUrl": "https://i.ibb.co/SwscQPPq/Chat-GPT-Image-Jul-12-2026-08-07-25-PM-removebg-preview.png",
+      "bannerUrl": "https://i.ibb.co/SwscQPPq/Chat-GPT-Image-Jul-12-2026-08-07-25-PM-removebg-preview.png",
+      "officialUrl": "https://vyceai.com/signup?ref=VYCE_HESZ3U",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "autor",
+      "name": "Autorouter",
+      "prefix": "autor",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.autorouter.top/v1",
+      "status": "active",
+      "imageUrl": "https://autorouter.top/logo.webp",
+      "bannerUrl": "https://autorouter.top/logo.webp",
+      "officialUrl": "https://autorouter.top/sign-up?aff=PkJa",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "frea",
+      "name": "Free Ai",
+      "prefix": "frea",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://free.ai.id/v1",
+      "status": "active",
+      "imageUrl": "https://free.ai.id/favicon.svg",
+      "bannerUrl": "https://free.ai.id/favicon.svg",
+      "officialUrl": "https://free.ai.id/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "naga",
+      "name": "Naga",
+      "prefix": "naga",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.naga.ac/v1",
+      "status": "active",
+      "imageUrl": "https://naga.ac/logo-light.svg",
+      "bannerUrl": "https://naga.ac/logo-light.svg",
+      "officialUrl": "https://naga.ac/join?ref=Y9Y-DNT",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "xkiro",
+      "name": "Xkiro",
+      "prefix": "xkiro",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.xkiro.com/v1",
+      "status": "active",
+      "imageUrl": "https://xkiro.com/images/logo/v2/xkiro-icon-color-small.svg",
+      "bannerUrl": "https://xkiro.com/images/logo/v2/xkiro-icon-color-small.svg",
+      "officialUrl": "https://xkiro.com/ref/WCUMAMG",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "apmix",
+      "name": "Apmix",
+      "prefix": "apmix",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.apmix.ai/v1",
+      "status": "active",
+      "imageUrl": "https://apmix.ai/icon.png?icon.0keaq9h39eggp.png",
+      "bannerUrl": "https://apmix.ai/icon.png?icon.0keaq9h39eggp.png",
+      "officialUrl": "https://apmix.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "anymo",
+      "name": "Anymodel",
+      "prefix": "anymo",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://anymodel.org/v1",
+      "status": "active",
+      "imageUrl": "https://anymodel.org/brand/logo-256.webp",
+      "bannerUrl": "https://anymodel.org/brand/logo-256.webp",
+      "officialUrl": "https://anymodel.org/?ref=2MHJMEC",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "infer",
+      "name": "Inferdex",
+      "prefix": "infer",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://inferdex.dev/v1",
+      "status": "active",
+      "imageUrl": "https://inferdex.dev/apple-touch-icon.png",
+      "bannerUrl": "",
+      "officialUrl": "https://inferdex.dev/?p=17496790",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "banso",
+      "name": "Bansos",
+      "prefix": "banso",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://bansos.gratis/v1",
+      "status": "active",
+      "imageUrl": "https://cdn5.telesco.pe/file/acnjWHZpKrDDPNCLWKd2XMhf_sUMKKpqdaJnRaJnpNeM4N2w8rsDwieYj0Ilvw7JWHBWgC_Xwn__XJoT2DUuSkYksL5cvSP8jnq4f4nKehNiEQmCsdl4RQAJaPUzo8TH1fGhmVYFdr9RqaMtDA1Mxlp9Xo59kbAsS9WNaDnKXPM4XWKOr-6oIPW_35-qAFNJFSp0gTdvJdbdR1UjbKU0IwdYV6YUOijC4NpoL983q5CVPmht80QLQsnQJNpUb0cnZbX3Q_LsU3ThG8MvZJBQ0vMF_5yESpVTzEt2S4Pl27IzrfuZYN3mR-AH95m5jkrZ4_IW-7spqXlrv2RULQW1DQ.jpg",
+      "bannerUrl": "",
+      "officialUrl": "https://t.me/bansosgratis_bot?start=ref_657696472",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "xingc",
+      "name": "Xingchiapi",
+      "prefix": "xingc",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.xingchiapi.com",
+      "status": "active",
+      "imageUrl": "https://xingchiapi.com/logo.svg",
+      "bannerUrl": "",
+      "officialUrl": "https://xingchiapi.com/register?aff=QH6NQPN7RRL6",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "inferw",
+      "name": "Inferway",
+      "prefix": "inferw",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.inferway.ai/v1",
+      "status": "active",
+      "imageUrl": "https://inferway.ai/favicon.ico",
+      "bannerUrl": "",
+      "officialUrl": "https://inferway.ai/r/FFRVFCBH",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "kado",
+      "name": "Kado",
+      "prefix": "kado",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://kado-kilo.ediziogetel.workers.dev/v1",
+      "status": "active",
+      "imageUrl": "https://kado.so/icon.svg",
+      "bannerUrl": "",
+      "officialUrl": "https://kado.so/invite/ke3mq4cm",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "megas",
+      "name": "Megaseek",
+      "prefix": "megas",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.megaseek.dev/v1",
+      "status": "active",
+      "imageUrl": "https://megaseek.dev/apple-touch-icon.png",
+      "bannerUrl": "",
+      "officialUrl": "https://megaseek.dev/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "apisf",
+      "name": "Apisfreellm",
+      "prefix": "apisf",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.apisfreellm.com/v1",
+      "status": "active",
+      "imageUrl": "https://apisfreellm.com/favicon.svg",
+      "bannerUrl": "",
+      "officialUrl": "https://apisfreellm.com/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "infera",
+      "name": "Inferaft",
+      "prefix": "infera",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://inferaft.com/v1",
+      "status": "active",
+      "imageUrl": "https://inferaft.com/icon.svg",
+      "bannerUrl": "",
+      "officialUrl": "https://inferaft.com/signup?ref=eb2f7b82",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "oneai",
+      "name": "Oneaiapikey",
+      "prefix": "oneai",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.oneaiapikey.com/v1",
+      "status": "active",
+      "imageUrl": "https://oneaiapikey.com/apple-touch-icon.png",
+      "bannerUrl": "",
+      "officialUrl": "https://oneaiapikey.com/console/sign-up?aff=REo7",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "sandb",
+      "name": "Sandbase",
+      "prefix": "sandb",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.sandbase.ai/v1",
+      "status": "active",
+      "imageUrl": "https://www.sandbase.ai/icon.svg",
+      "bannerUrl": "",
+      "officialUrl": "https://www.sandbase.ai/i/QVXs__4VSsGJ6qTdMX2FTA",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "openc",
+      "name": "Opencode",
+      "prefix": "openc",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://opencode.ai/inference/openai/v1",
+      "status": "active",
+      "imageUrl": "https://opencode.ai/apple-touch-icon.png",
+      "bannerUrl": "",
+      "officialUrl": "https://opencode.ai/",
+      "fixed": true,
+      "hidden": false
+    },
+    {
+      "id": "numes",
+      "name": "Numes",
+      "prefix": "numes",
+      "kind": "apikey",
+      "apiKey": "",
+      "apiKeys": [],
+      "baseUrl": "https://api.numes.ai/api/v1",
+      "status": "active",
+      "imageUrl": "https://www.google.com/s2/favicons?domain=numes.ai&sz=128",
+      "bannerUrl": "",
+      "officialUrl": "https://numes.ai/",
+      "fixed": true,
+      "hidden": false
+    }
+  ],
+  "models": [
+    {
+      "id": "39a28d1f-7762-463f-a66b-97cd970afdfb",
+      "providerId": "coa",
+      "name": "deepseek-v4-1-flash-1017",
+      "prefixedId": "coa-deepseek-v4-1-flash-1017",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "205d4772-d97a-408a-8c3c-0f595348e941",
+      "providerId": "100mi",
+      "name": "deepseek-v4.1-flash-free",
+      "prefixedId": "100mi-deepseek-v4.1-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "900ad1d0-1f7a-4383-b2a7-f7f4741f5eaa",
+      "providerId": "100mi",
+      "name": "jev-1.13-free",
+      "prefixedId": "100mi-jev-1.13-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "13681965-01f1-4f2f-92dc-737c3a85de4d",
+      "providerId": "qrono",
+      "name": "claude-haiku-5.5",
+      "prefixedId": "qrono-claude-haiku-5.5",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "0cc6cd6f-216a-43b4-92a7-edb61a17815a",
+      "providerId": "night",
+      "name": "glm-5.3-flash-free",
+      "prefixedId": "night-glm-5.3-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "a6a52e59-fe97-46e6-b7b7-0a62dc053022",
+      "providerId": "freem",
+      "name": "deepseek-v4.1-flash",
+      "prefixedId": "freem-deepseek-v4.1-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "028e2bac-d973-4a65-b86f-eb84159cb49e",
+      "providerId": "radox",
+      "name": "deepseek-v4-flash-0731",
+      "prefixedId": "radox-deepseek-v4-flash-0731",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "7c17bbd0-35e2-43c1-93df-6cfb71b265e4",
+      "providerId": "aihub",
+      "name": "xiaomi-mimo-v2.6-pro-free",
+      "prefixedId": "aihub-xiaomi-mimo-v2.6-pro-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "690b009c-8504-481a-b192-2b7a29273637",
+      "providerId": "aihub",
+      "name": "xiaomi-mimo-v2.6-flash-free",
+      "prefixedId": "aihub-xiaomi-mimo-v2.6-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e594cdc3-be19-4377-81a7-ef188f10df77",
+      "providerId": "aihub",
+      "name": "nemotron-3.5-lightning-free",
+      "prefixedId": "aihub-nemotron-3.5-lightning-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e22f502c-1d8b-42fe-8ef4-e16782d36375",
+      "providerId": "aihub",
+      "name": "coding-kimi-k3-free",
+      "prefixedId": "aihub-coding-kimi-k3-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c8995ff2-8073-4044-8746-92fd56e98a30",
+      "providerId": "aihub",
+      "name": "north-mini-code-free",
+      "prefixedId": "aihub-north-mini-code-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f8cb8194-e2a7-4f5c-af7c-97e4a758be5c",
+      "providerId": "aihub",
+      "name": "nemotron-3-ultra-550b-a55b-free",
+      "prefixedId": "aihub-nemotron-3-ultra-550b-a55b-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "617c02b5-50f2-474a-bdbd-1c3af4ed7d50",
+      "providerId": "aihub",
+      "name": "coding-minimax-m3-free",
+      "prefixedId": "aihub-coding-minimax-m3-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "3a587965-22a3-44c9-9793-749d4aaeff0d",
+      "providerId": "aihub",
+      "name": "nemotron-3-nano-omni-30b-a3b-reasoning-free",
+      "prefixedId": "aihub-nemotron-3-nano-omni-30b-a3b-reasoning-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "85100257-7636-4469-99f8-88e77046f77a",
+      "providerId": "aihub",
+      "name": "coding-glm-5.1-free",
+      "prefixedId": "aihub-coding-glm-5.1-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "5750353d-07f1-4cd4-8f53-c397e2612b77",
+      "providerId": "aihub",
+      "name": "gemma-4-31b-it-free",
+      "prefixedId": "aihub-gemma-4-31b-it-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "11ff2fed-1d8a-4178-aa05-36ba2a7eabfa",
+      "providerId": "aihub",
+      "name": "gemma-4-26b-a4b-it-free",
+      "prefixedId": "aihub-gemma-4-26b-a4b-it-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "bb5720ec-6cf3-423d-b3a4-bd9925411813",
+      "providerId": "aihub",
+      "name": "coding-minimax-m2.7-free",
+      "prefixedId": "aihub-coding-minimax-m2.7-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f1e99bd2-652d-4996-82d2-eb3c4452f0d9",
+      "providerId": "aihub",
+      "name": "coding-glm-5-turbo-free",
+      "prefixedId": "aihub-coding-glm-5-turbo-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "7d7788b6-7a60-4d36-ab0f-1f08ac670f52",
+      "providerId": "aihub",
+      "name": "coding-minimax-m2.5-free",
+      "prefixedId": "aihub-coding-minimax-m2.5-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "bca8d883-0fe2-43ab-8608-403086f08c92",
+      "providerId": "aihub",
+      "name": "coding-glm-5-free",
+      "prefixedId": "aihub-coding-glm-5-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c9f308f8-9632-46d8-a668-4c5f2f244a0b",
+      "providerId": "aihub",
+      "name": "glm-4.7-flash-free",
+      "prefixedId": "aihub-glm-4.7-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "5927c6a3-de59-4771-b8e6-226ad07ad233",
+      "providerId": "aihub",
+      "name": "coding-minimax-m2-free",
+      "prefixedId": "aihub-coding-minimax-m2-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "041447b2-a219-404e-a413-087386c8d69b",
+      "providerId": "aihub",
+      "name": "coding-glm-4.6-free",
+      "prefixedId": "aihub-coding-glm-4.6-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c7c10cea-715b-41c5-933f-d8cbdd0f48e4",
+      "providerId": "aihub",
+      "name": "nemotron-3.5-super-vl-free",
+      "prefixedId": "aihub-nemotron-3.5-super-vl-free",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": true,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c535e1b5-c612-4bfc-8337-2f5c58f8869e",
+      "providerId": "aihub",
+      "name": "k2.6-code-preview-free",
+      "prefixedId": "aihub-k2.6-code-preview-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "5cd1081f-6b4a-47f2-ac39-b6fe1147b525",
+      "providerId": "aihub",
+      "name": "qwen3.6-plus-preview-free",
+      "prefixedId": "aihub-qwen3.6-plus-preview-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "a3fafd24-34e7-4ffb-bfed-f9f238a1c37b",
+      "providerId": "anyro",
+      "name": "minimax/minimax-m3.1-flash",
+      "prefixedId": "anyro-minimax/minimax-m3.1-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "ff124e45-7085-4825-8dde-0497b30500bc",
+      "providerId": "anyro",
+      "name": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "prefixedId": "anyro-nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": true,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "8198da46-4893-4af0-8802-4c09beccec34",
+      "providerId": "anyro",
+      "name": "meta/muse-glimmer-30b",
+      "prefixedId": "anyro-meta/muse-glimmer-30b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "35e78668-a030-4ccb-b224-30ff9d491e67",
+      "providerId": "anyro",
+      "name": "nvidia/nemotron-3-ultra-550b-a55b",
+      "prefixedId": "anyro-nvidia/nemotron-3-ultra-550b-a55b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f8d2ea01-557e-4dd6-aae3-ef44c1a0c861",
+      "providerId": "anyro",
+      "name": "qwen/qwen2.5-coder-32b-instruct",
+      "prefixedId": "anyro-qwen/qwen2.5-coder-32b-instruct",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f3b06a10-72e4-44ee-82e2-8e406dc75b10",
+      "providerId": "apine",
+      "name": "free/hy4-flash",
+      "prefixedId": "apine-free/hy4-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "ad2cb811-260d-476d-87fa-8102c006c940",
+      "providerId": "apine",
+      "name": "free/mimo-v2.6-pro",
+      "prefixedId": "apine-free/mimo-v2.6-pro",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e3ad9f28-6244-4a68-8250-b6bc475d8501",
+      "providerId": "apine",
+      "name": "free/hy4",
+      "prefixedId": "apine-free/hy4",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "735c283f-844a-438c-a29c-6f6c8ddfc66a",
+      "providerId": "apine",
+      "name": "free/minimax-m3.1-flash",
+      "prefixedId": "apine-free/minimax-m3.1-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c7b63266-aa7a-427e-8d4e-f0e41929f780",
+      "providerId": "openl",
+      "name": "openllm/deepseek/deepseek-v4.1-flash",
+      "prefixedId": "openl-openllm/deepseek/deepseek-v4.1-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "ff343522-2939-452e-9913-3e128bc72798",
+      "providerId": "openl",
+      "name": "openllm/qwen/qwen3.7-plus",
+      "prefixedId": "openl-openllm/qwen/qwen3.7-plus",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "4b68ad5b-f961-464c-81ef-300929d2af12",
+      "providerId": "groq",
+      "name": "meta-llama/llama-prompt-guard-2-22m",
+      "prefixedId": "groq-meta-llama/llama-prompt-guard-2-22m",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "34d0908a-e28d-4063-b1d0-e23a375b5afe",
+      "providerId": "groq",
+      "name": "qwen/qwen3.8-27b",
+      "prefixedId": "groq-qwen/qwen3.8-27b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "563694b7-21a8-458c-882b-66f0c6830895",
+      "providerId": "groq",
+      "name": "meta-llama/llama-prompt-guard-2-86m",
+      "prefixedId": "groq-meta-llama/llama-prompt-guard-2-86m",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "2c1d064e-f249-4e42-9269-e06e847c5bef",
+      "providerId": "groq",
+      "name": "openai/gpt-oss-safeguard-20b",
+      "prefixedId": "groq-openai/gpt-oss-safeguard-20b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "5638611b-8e62-4972-8285-5aa91b2da575",
+      "providerId": "groq",
+      "name": "openai/gpt-oss-20b",
+      "prefixedId": "groq-openai/gpt-oss-20b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "178df7cf-b685-4d9b-9089-614b3534bab7",
+      "providerId": "groq",
+      "name": "openai/gpt-oss-120b",
+      "prefixedId": "groq-openai/gpt-oss-120b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "d586a68f-58b7-4d79-a775-34fde5bcb693",
+      "providerId": "coher",
+      "name": "command-a-vision-07-2025",
+      "prefixedId": "coher-command-a-vision-07-2025",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "02c4e6dc-106e-48fc-b159-04433e54fc7d",
+      "providerId": "coher",
+      "name": "rerank-multilingual-v3.0",
+      "prefixedId": "coher-rerank-multilingual-v3.0",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "86886035-6b7c-4c48-92ee-5096afc52ce2",
+      "providerId": "nvidi",
+      "name": "minimaxai/minimax-m3.1-flash",
+      "prefixedId": "nvidi-minimaxai/minimax-m3.1-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "7c5a7914-f593-4815-81b8-ae221fb854ac",
+      "providerId": "nvidi",
+      "name": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "prefixedId": "nvidi-nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": true,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "9db265ad-7dfb-4446-9ef1-28c2b81ecb7c",
+      "providerId": "nvidi",
+      "name": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "prefixedId": "nvidi-nvidia/nemotron-3.5-lightning-30b-a3b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "5a8dca98-0f04-45cc-ae86-6c27626dc5ae",
+      "providerId": "nvidi",
+      "name": "nvidia/nemotron-3-ultra-550b-a55b",
+      "prefixedId": "nvidi-nvidia/nemotron-3-ultra-550b-a55b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "9567ca2e-6843-422e-9e02-015b8eb2c9d2",
+      "providerId": "mist",
+      "name": "mistral-code-latest",
+      "prefixedId": "mist-mistral-code-latest",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "8a1e7df4-5d89-4204-a448-be7963e338b6",
+      "providerId": "mist",
+      "name": "codestral-latest",
+      "prefixedId": "mist-codestral-latest",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "b6475d16-ccc0-4155-b8fa-56a0f77e069d",
+      "providerId": "mist",
+      "name": "mistral-medium-latest",
+      "prefixedId": "mist-mistral-medium-latest",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "6352c03c-cfcf-441d-b9a5-9f767a16a6ce",
+      "providerId": "mist",
+      "name": "mistral-small-latest",
+      "prefixedId": "mist-mistral-small-latest",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "672eb213-1997-4092-aa2f-eb1dea5b816a",
+      "providerId": "mist",
+      "name": "magistral-small-latest",
+      "prefixedId": "mist-magistral-small-latest",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "7b5a1338-3df8-41e0-85ea-2064c8b286d7",
+      "providerId": "openad",
+      "name": "auto-free",
+      "prefixedId": "openad-auto-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "fa345dbf-3ba0-4bce-81ff-54d10e333d24",
+      "providerId": "nara",
+      "name": "agnes-2.5-flash",
+      "prefixedId": "nara-agnes-2.5-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "48dcf62b-cfe3-4f28-8876-b734ae6126f7",
+      "providerId": "agnes",
+      "name": "agnes-3.0-flash",
+      "prefixedId": "agnes-3.0-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "d7ff2285-c3c5-4c6f-ac22-b6da15d81d2b",
+      "providerId": "agnes",
+      "name": "agnes-2.5-flash",
+      "prefixedId": "agnes-2.5-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "63ddf138-ce6a-40de-9322-b747aa6d8e79",
+      "providerId": "agnes",
+      "name": "agnes-2.5-pro",
+      "prefixedId": "agnes-2.5-pro",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "eaa9a3e3-95f3-48ff-bf44-babdde19d3d3",
+      "providerId": "inta",
+      "name": "intern-latest",
+      "prefixedId": "inta-intern-latest",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "00cebffc-121e-4bba-a220-8f64e436790e",
+      "providerId": "inta",
+      "name": "intern-s2",
+      "prefixedId": "inta-intern-s2",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "983d3007-1575-464b-b0a3-05ccfb5eef4d",
+      "providerId": "typho",
+      "name": "typhoon-ocr-v1.5",
+      "prefixedId": "typho-typhoon-ocr-v1.5",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": true,
+        "search": false,
+        "tools": false
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "4c791dcf-0dde-4368-b178-53ebc234fa90",
+      "providerId": "typho",
+      "name": "typhoon-ocr",
+      "prefixedId": "typho-typhoon-ocr",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": true,
+        "search": false,
+        "tools": false
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "d201a78d-78b6-4e36-9b71-2577140f7ef8",
+      "providerId": "typho",
+      "name": "typhoon-ocr-v2",
+      "prefixedId": "typho-typhoon-ocr-v2",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": true,
+        "search": false,
+        "tools": false
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c6669579-590e-4bc8-85fc-0e3a9602de4c",
+      "providerId": "typho",
+      "name": "typhoon-ocr-preview",
+      "prefixedId": "typho-typhoon-ocr-preview",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": true,
+        "search": false,
+        "tools": false
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "fda6c2e5-f681-4c2c-ac00-9323105ef7b9",
+      "providerId": "typho",
+      "name": "typhoon-asr-realtime",
+      "prefixedId": "typho-typhoon-asr-realtime",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "ed28f572-1692-423b-b64e-7543f149ab2d",
+      "providerId": "typho",
+      "name": "typhoon-isan-asr-realtime",
+      "prefixedId": "typho-typhoon-isan-asr-realtime",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e2fcbead-cd9d-4e49-8632-e717f6e8d6ee",
+      "providerId": "typho",
+      "name": "typhoon-asr-edge",
+      "prefixedId": "typho-typhoon-asr-edge",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "4a6c9f63-3e4b-4d99-a5f2-e14509a27a35",
+      "providerId": "typho",
+      "name": "typhoon-v2.5-30b-a3b-instruct",
+      "prefixedId": "typho-typhoon-v2.5-30b-a3b-instruct",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "bfdd601a-b805-43f0-afe5-f9e6e6b29b76",
+      "providerId": "anyap",
+      "name": "recursive/flint-v1.0:free",
+      "prefixedId": "anyap-recursive/flint-v1.0:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f6d57fac-f252-4cba-8dcf-ae587aae91c7",
+      "providerId": "anyap",
+      "name": "dots-studio/dots-3-note-preview:free",
+      "prefixedId": "anyap-dots-studio/dots-3-note-preview:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "91cc9f79-523a-4886-837c-327313252590",
+      "providerId": "orcar",
+      "name": "orcarouter/free",
+      "prefixedId": "orcar-orcarouter/free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "5a94d267-701d-420f-b10e-bf5460495b94",
+      "providerId": "orcar",
+      "name": "deepseek/deepseek-v4-flash-free",
+      "prefixedId": "orcar-deepseek/deepseek-v4-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "6cc4b6bc-2de3-40d3-ba15-eaad80ca2b6f",
+      "providerId": "orcar",
+      "name": "deepseek/deepseek-v4.1-flash-free",
+      "prefixedId": "orcar-deepseek/deepseek-v4.1-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "8fd1d4ac-3674-4200-bdfa-25ed40d6cab2",
+      "providerId": "orcar",
+      "name": "tencent/hy3-free",
+      "prefixedId": "orcar-tencent/hy3-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "935e97cb-94cf-41b5-96ea-d01167dddcd1",
+      "providerId": "orcar",
+      "name": "tencent/hy4-preview-free",
+      "prefixedId": "orcar-tencent/hy4-preview-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f126f808-7447-40b0-924d-f282563272d3",
+      "providerId": "orcar",
+      "name": "z-ai/glm-5.3-flash-free",
+      "prefixedId": "orcar-z-ai/glm-5.3-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "4eb4fbd6-0093-4684-990c-d2cc1bf4912d",
+      "providerId": "bazaa",
+      "name": "nemotron-3.5-lightning-free",
+      "prefixedId": "bazaa-nemotron-3.5-lightning-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e5bd0713-e63a-4fde-8b6a-4f17bcd89ff3",
+      "providerId": "bazaa",
+      "name": "deepseek-v4-flash-0731free",
+      "prefixedId": "bazaa-deepseek-v4-flash-0731free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "af8b5ec3-3545-45e7-8e2f-05b060301f2d",
+      "providerId": "bazaa",
+      "name": "deepseek/deepseek-v4-flash-0731free:free",
+      "prefixedId": "bazaa-deepseek/deepseek-v4-flash-0731free:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "35673b76-c9bb-40d2-9ea5-3993700f8465",
+      "providerId": "bazaa",
+      "name": "auto:free",
+      "prefixedId": "bazaa-auto:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e38a9ad9-5d17-4b01-aa93-f38ca88bcaa1",
+      "providerId": "bazaa",
+      "name": "nvidia/nemotron-3.5-lightning-free:free",
+      "prefixedId": "bazaa-nvidia/nemotron-3.5-lightning-free:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "3a2b4e4c-9072-4143-a5cd-a317b3bf9ab8",
+      "providerId": "bazaa",
+      "name": "qwen/qwen3.7-flash:free",
+      "prefixedId": "bazaa-qwen/qwen3.7-flash:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "6411e1e2-3b64-4815-8a51-907c01e3a6c9",
+      "providerId": "hcnse",
+      "name": "Qwen3.8-Flash-Next",
+      "prefixedId": "hcnse-qwen3.8-flash-next",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "da6d1de3-ff60-4728-a69f-e3388de74a10",
+      "providerId": "autor",
+      "name": "nemotron-3-ultra",
+      "prefixedId": "autor-nemotron-3-ultra",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "cf3a7e1a-fe51-4ec7-bc3b-96e9953f4be5",
+      "providerId": "frea",
+      "name": "mimo-v2.6-flash-free",
+      "prefixedId": "frea-mimo-v2.6-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "42ef7815-0487-40d3-a129-58f8f1c02747",
+      "providerId": "frea",
+      "name": "big-pickle",
+      "prefixedId": "frea-big-pickle",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "45084864-e9c2-46b0-97b5-ea284adcb579",
+      "providerId": "frea",
+      "name": "deepseek-v4.1-flash-free",
+      "prefixedId": "frea-deepseek-v4.1-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "cb6dc2fc-da26-4a10-b4af-018476f7f8bd",
+      "providerId": "frea",
+      "name": "glm-5.3-flash-free",
+      "prefixedId": "frea-glm-5.3-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "5ff3cada-7b3c-4737-9b79-d15489f2209d",
+      "providerId": "frea",
+      "name": "hy4-flash-free",
+      "prefixedId": "frea-hy4-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "0b12a47e-2e7d-42d5-a585-8ae57169d707",
+      "providerId": "frea",
+      "name": "kilo-auto/free",
+      "prefixedId": "frea-kilo-auto/free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "8f238f0d-c346-4817-880b-e9e1d0c3ed9d",
+      "providerId": "frea",
+      "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "prefixedId": "frea-nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "46a4376b-407b-4a0f-bfe3-e188e2e55e75",
+      "providerId": "frea",
+      "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "prefixedId": "frea-nvidia/nemotron-3-ultra-550b-a55b:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "729c0708-575d-45c9-b988-220705e5fb6a",
+      "providerId": "frea",
+      "name": "nvidia/nemotron-3.5-lightning:free",
+      "prefixedId": "frea-nvidia/nemotron-3.5-lightning:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "8882f54e-1989-4801-930f-1f549d51cd17",
+      "providerId": "frea",
+      "name": "nvidia/nemotron-3.5-super-vl:free",
+      "prefixedId": "frea-nvidia/nemotron-3.5-super-vl:free",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": true,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "3484e510-e574-40bc-a647-6f4baba2f3fe",
+      "providerId": "frea",
+      "name": "ovh-free/gpt-oss-120b",
+      "prefixedId": "frea-ovh-free/gpt-oss-120b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "43b1a8f4-7113-4681-befc-7376c275d16b",
+      "providerId": "frea",
+      "name": "ovh-free/Qwen3.5-397B-A17B",
+      "prefixedId": "frea-ovh-free/qwen3.5-397b-a17b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "a98f1dfb-83e9-45eb-addf-391432930732",
+      "providerId": "frea",
+      "name": "ovh-free/Meta-Llama-3_3-70B-Instruct",
+      "prefixedId": "frea-ovh-free/meta-llama-3_3-70b-instruct",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "4213ff8b-6418-4b37-a69e-0f4570e51b5a",
+      "providerId": "naga",
+      "name": "nvidia/nemotron-3.5-super-vl:free",
+      "prefixedId": "naga-nvidia/nemotron-3.5-super-vl:free",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": true,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "bfbda437-0d75-4947-be60-07442345dea3",
+      "providerId": "naga",
+      "name": "cohere/north-mini-code:free",
+      "prefixedId": "naga-cohere/north-mini-code:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "0b0456e7-2e80-4a17-8821-95b88dee9ec1",
+      "providerId": "naga",
+      "name": "nvidia/llama-nemotron-rerank-vl-1b-v2:free",
+      "prefixedId": "naga-nvidia/llama-nemotron-rerank-vl-1b-v2:free",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": true,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c68308bf-1fbc-4d2f-bea1-0ab4b8c2b8f8",
+      "providerId": "naga",
+      "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "prefixedId": "naga-nvidia/nemotron-3-ultra-550b-a55b:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "d6dca1e6-0eaf-4502-9883-22e2ba1389b2",
+      "providerId": "naga",
+      "name": "google/gemini-2.5-flash:free",
+      "prefixedId": "naga-google/gemini-2.5-flash:free",
+      "context": 1000000,
+      "caps": {
+        "vision": true,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "d06b7f24-b0ee-4bc6-8738-736e27f9233c",
+      "providerId": "xkiro",
+      "name": "mistralai/mistral-medium-3.5",
+      "prefixedId": "xkiro-mistralai/mistral-medium-3.5",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "20aa612d-b6b3-4ad9-8b54-206cb2d40448",
+      "providerId": "xkiro",
+      "name": "mistralai/mistral-small-2603",
+      "prefixedId": "xkiro-mistralai/mistral-small-2603",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "44eb2874-13fa-4674-a5bf-6e8f33892f1a",
+      "providerId": "xkiro",
+      "name": "mistralai/codestral-2508",
+      "prefixedId": "xkiro-mistralai/codestral-2508",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e948c3e0-f949-4353-815b-47522042b3f5",
+      "providerId": "xkiro",
+      "name": "mistralai/devstral-medium",
+      "prefixedId": "xkiro-mistralai/devstral-medium",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "28226230-ae1b-4f1e-9d65-d592099fcbf6",
+      "providerId": "anymo",
+      "name": "am/nemotron-3-ultra-550b-a55b",
+      "prefixedId": "anymo-am/nemotron-3-ultra-550b-a55b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "da6c5bd6-e437-4bc0-8b80-98f582cfbeac",
+      "providerId": "anymo",
+      "name": "am/free",
+      "prefixedId": "anymo-am/free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "127e81a3-fb4d-495a-bf84-c704e7a67fd4",
+      "providerId": "anymo",
+      "name": "am/gpt-oss-20b",
+      "prefixedId": "anymo-am/gpt-oss-20b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "dcad37ae-32e4-48fa-9fc1-b015e481efc8",
+      "providerId": "anymo",
+      "name": "am/laguna-xs-2.1",
+      "prefixedId": "anymo-am/laguna-xs-2.1",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "9f5b81b1-142f-471c-84e3-8a920e9dbb02",
+      "providerId": "infer",
+      "name": "inferdex/deepseek-v4.1-flash-1214-eco",
+      "prefixedId": "infer-inferdex/deepseek-v4.1-flash-1214-eco",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "b70c3cf8-8b30-43e7-a16a-f1882fafe2b6",
+      "providerId": "banso",
+      "name": "claude-fable-5.2",
+      "prefixedId": "banso-claude-fable-5.2",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "efea8b57-0ec4-4213-bf63-091fdda8407a",
+      "providerId": "banso",
+      "name": "claude-opus-5.6",
+      "prefixedId": "banso-claude-opus-5.6",
+      "context": 200000,
+      "caps": {
+        "vision": true,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "45138ee6-aaae-4afa-8190-f35a3d5e4390",
+      "providerId": "banso",
+      "name": "claude-opus-5.5",
+      "prefixedId": "banso-claude-opus-5.5",
+      "context": 200000,
+      "caps": {
+        "vision": true,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "4309791c-85d8-473d-9ac7-8b996d4624de",
+      "providerId": "banso",
+      "name": "gpt-6.3-astra",
+      "prefixedId": "banso-gpt-6.3-astra",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f3bc98b8-61f7-48f9-8260-6674d8d6ea91",
+      "providerId": "banso",
+      "name": "gpt-6.2-sol",
+      "prefixedId": "banso-gpt-6.2-sol",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "a9f9d3d9-8f31-494c-bddf-5bb8c29ec4c3",
+      "providerId": "banso",
+      "name": "gemini-4-carbon",
+      "prefixedId": "banso-gemini-4-carbon",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "648408c1-8b9f-4a20-8135-10c115b3202a",
+      "providerId": "banso",
+      "name": "gemini-4-neon",
+      "prefixedId": "banso-gemini-4-neon",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "eca06c47-c96e-44ca-a713-8a8fd7712a98",
+      "providerId": "banso",
+      "name": "qwen4-max",
+      "prefixedId": "banso-qwen4-max",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "9777404c-0e4b-422a-b44d-25482292d2f5",
+      "providerId": "banso",
+      "name": "kimi-k3.1-pro",
+      "prefixedId": "banso-kimi-k3.1-pro",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "1be5df24-de5c-4883-8006-4768c39d1051",
+      "providerId": "banso",
+      "name": "glm-5.4",
+      "prefixedId": "banso-glm-5.4",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "2ed2c83f-2884-4559-aa70-30ed81d66038",
+      "providerId": "banso",
+      "name": "minimax-m4",
+      "prefixedId": "banso-minimax-m4",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "fd4a3a3a-ccba-4f52-a2c2-02818c99160f",
+      "providerId": "banso",
+      "name": "deepseek-v4.1-flash-1017",
+      "prefixedId": "banso-deepseek-v4.1-flash-1017",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "6e10d2c3-0490-4dde-8905-8a15f5068926",
+      "providerId": "banso",
+      "name": "deepseek-v4.1-flash-1214",
+      "prefixedId": "banso-deepseek-v4.1-flash-1214",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c7e536c4-ec5e-4dae-8bbc-014e77372eb2",
+      "providerId": "vycea",
+      "name": "gpt-6-luna",
+      "prefixedId": "vycea-gpt-6-luna",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c1598de8-bcdf-4563-a314-7deed8c75024",
+      "providerId": "vycea",
+      "name": "deepseek-v4.1-flash-1214",
+      "prefixedId": "vycea-deepseek-v4.1-flash-1214",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "9f3442ac-764a-4f6f-9c49-6cf38d359fba",
+      "providerId": "xingc",
+      "name": "gpt-6.1-sol",
+      "prefixedId": "xingc-gpt-6.1-sol",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "6bcff7c1-fd91-4b66-915b-473ff61c3d97",
+      "providerId": "inferw",
+      "name": "qwen/qwen4-35b-a3b-uncensored",
+      "prefixedId": "inferw-qwen/qwen4-35b-a3b-uncensored",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "529860f2-9d4a-4110-be2d-008897fcb282",
+      "providerId": "kado",
+      "name": "kado",
+      "prefixedId": "kado-kado",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "b2fdc096-6360-443a-ac16-09803a575756",
+      "providerId": "megas",
+      "name": "deepseek-v4.1-flash",
+      "prefixedId": "megas-deepseek-v4.1-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "3f5684d0-6364-48a4-9158-ac9fc294e6ec",
+      "providerId": "apisf",
+      "name": "free-ai",
+      "prefixedId": "apisf-free-ai",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f49f3ca7-4ee8-4160-9601-8d31c94723e6",
+      "providerId": "sandb",
+      "name": "deepseek/deepseek-v4.1-flash-1214:free",
+      "prefixedId": "sandb-deepseek/deepseek-v4.1-flash-1214:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "14d72805-8393-4cac-995b-8a13e76a2d63",
+      "providerId": "numes",
+      "name": "deepseek/deepseek-v4.1-flash:free",
+      "prefixedId": "numes-deepseek/deepseek-v4.1-flash:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "b60c61c3-9c8f-4eba-b8bc-b2cf21cda4d2",
+      "providerId": "infera",
+      "name": "kimi-k3.1-pro",
+      "prefixedId": "infera-kimi-k3.1-pro",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "2b63c3d3-ec71-4d6d-82a4-e1f319811fdd",
+      "providerId": "infera",
+      "name": "glm-5.3",
+      "prefixedId": "infera-glm-5.3",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "0dd6bcea-01da-45a3-84bd-b0c4fdcb20e9",
+      "providerId": "infera",
+      "name": "glm-5.3-flash",
+      "prefixedId": "infera-glm-5.3-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "493bbd30-98eb-49fb-bf59-ba8f8d154f28",
+      "providerId": "infera",
+      "name": "deepseek-v4.1-flash-1214-uncensored",
+      "prefixedId": "infera-deepseek-v4.1-flash-1214-uncensored",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "0d359733-6613-48f6-b9de-cb3109820294",
+      "providerId": "infera",
+      "name": "deepseek-v4.1-flash",
+      "prefixedId": "infera-deepseek-v4.1-flash",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "074197fa-11fa-4a65-a99c-87363d491cc7",
+      "providerId": "infera",
+      "name": "deepseek-v4.1-flash-speed",
+      "prefixedId": "infera-deepseek-v4.1-flash-speed",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "31b4e38c-c584-4cde-bf86-1d7a047ecd70",
+      "providerId": "infera",
+      "name": "deepseek-v4.1-flash-uncensored-fast",
+      "prefixedId": "infera-deepseek-v4.1-flash-uncensored-fast",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "37c46616-189e-4adf-838e-cbf506a44c79",
+      "providerId": "infera",
+      "name": "glm-5.3-uncensored",
+      "prefixedId": "infera-glm-5.3-uncensored",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e97d838a-df93-4f69-bf57-484356b84d0c",
+      "providerId": "infera",
+      "name": "glm-5.3-flash-uncensored",
+      "prefixedId": "infera-glm-5.3-flash-uncensored",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "2809b18d-463e-4894-9b16-c747c31ddd71",
+      "providerId": "infera",
+      "name": "mimo-v2.6-pro",
+      "prefixedId": "infera-mimo-v2.6-pro",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "0b34a6d9-478e-4581-b0df-d366d2d948f7",
+      "providerId": "infera",
+      "name": "qwen4-35b",
+      "prefixedId": "infera-qwen4-35b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "c82b27f8-1c7d-4b80-9661-a29f53750315",
+      "providerId": "infera",
+      "name": "gemma-4-31b",
+      "prefixedId": "infera-gemma-4-31b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "6a99b9f6-ea85-430c-abc9-5c6921112227",
+      "providerId": "infera",
+      "name": "ergo",
+      "prefixedId": "infera-ergo",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "b2b1a116-9512-4582-a9ca-292135b0ddae",
+      "providerId": "apmix",
+      "name": "hy4.1-flash-free",
+      "prefixedId": "apmix-hy4.1-flash-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "4443d1d1-0581-49e8-b4cb-afa0403570a1",
+      "providerId": "bqian",
+      "name": "deepseek-v4-pro",
+      "prefixedId": "bqian-deepseek-v4-pro",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "21cb841a-3867-4157-8999-c30193f5efad",
+      "providerId": "bqian",
+      "name": "deepseek-v4.1-flash-1214",
+      "prefixedId": "bqian-deepseek-v4.1-flash-1214",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "172e818f-8d63-47af-b830-a02f7d4e3cf4",
+      "providerId": "bqian",
+      "name": "glm-5.4",
+      "prefixedId": "bqian-glm-5.4",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "efcd648b-4743-4a15-be90-3c183c39bc02",
+      "providerId": "bqian",
+      "name": "glm-5.3",
+      "prefixedId": "bqian-glm-5.3",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "e8012d52-546b-4bc1-859d-c4127470d3e1",
+      "providerId": "bqian",
+      "name": "qwen3.5-397b-a17b",
+      "prefixedId": "bqian-qwen3.5-397b-a17b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "6fd69035-6984-46f7-9f17-238e81f7c3f2",
+      "providerId": "bqian",
+      "name": "minimax-m4",
+      "prefixedId": "bqian-minimax-m4",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "114ca7c2-5e5a-4c61-898f-4d1a966cb7b0",
+      "providerId": "bqian",
+      "name": "ernie-5.1",
+      "prefixedId": "bqian-ernie-5.1",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "d364c248-5265-4e16-9c26-e138f331f285",
+      "providerId": "kenar",
+      "name": "glm-4-7-flash:free",
+      "prefixedId": "kenar-glm-4-7-flash:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "74bc4f60-e914-4584-920d-5c0905e5415a",
+      "providerId": "openr",
+      "name": "openrouter/free",
+      "prefixedId": "openr-openrouter/free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "bfdab766-0f2e-4708-ab77-106bb5f66979",
+      "providerId": "openr",
+      "name": "z-ai/glm-5.3:free",
+      "prefixedId": "openr-z-ai/glm-5.3:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "af951575-f5a6-4bc3-9e87-ed7a92fd85ed",
+      "providerId": "openr",
+      "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "prefixedId": "openr-nvidia/nemotron-3-ultra-550b-a55b:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "f11de939-01f6-46f3-a194-6972a6507eac",
+      "providerId": "openr",
+      "name": "nvidia/nemotron-3.5-lightning:free",
+      "prefixedId": "openr-nvidia/nemotron-3.5-lightning:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "43bdd47a-6d4b-45e2-b9d8-111ea302e056",
+      "providerId": "openr",
+      "name": "nvidia/nemotron-3.5-super-vl:free",
+      "prefixedId": "openr-nvidia/nemotron-3.5-super-vl:free",
+      "context": 128000,
+      "caps": {
+        "vision": true,
+        "ocr": true,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "98ce4219-59d4-4866-bd3e-a1ce5e4f2916",
+      "providerId": "openr",
+      "name": "google/gemma-4-31b-it:free",
+      "prefixedId": "openr-google/gemma-4-31b-it:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "7f8b8791-d1fb-435c-b9cc-cc465191f4de",
+      "providerId": "openr",
+      "name": "google/gemma-4-26b-a4b-it:free",
+      "prefixedId": "openr-google/gemma-4-26b-a4b-it:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "d8ae697e-335a-487a-bb75-49f340c2f7b7",
+      "providerId": "openr",
+      "name": "recursive/flint-v1.1:free",
+      "prefixedId": "openr-recursive/flint-v1.1:free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "ad99b447-6ef4-42bd-a423-e0c85eb454ed",
+      "providerId": "reque",
+      "name": "nvidia/nemotron-3-super-120b-a12b",
+      "prefixedId": "reque-nvidia/nemotron-3-super-120b-a12b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "32406c31-264d-49d1-b3b3-22b0c165b013",
+      "providerId": "reque",
+      "name": "nvidia/nemotron-3-ultra-550b-a55b",
+      "prefixedId": "reque-nvidia/nemotron-3-ultra-550b-a55b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "398b687b-52ef-4023-8304-688719d1f0bc",
+      "providerId": "reque",
+      "name": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "prefixedId": "reque-nvidia/nemotron-3.5-lightning-30b-a3b",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    },
+    {
+      "id": "b302251d-1c36-42ea-8500-32f96444d1ef",
+      "providerId": "frea",
+      "name": "free.ai.id/mistral-5-nano-abliterated-free",
+      "prefixedId": "frea-free.ai.id/mistral-5-nano-abliterated-free",
+      "context": 128000,
+      "caps": {
+        "vision": false,
+        "ocr": false,
+        "search": false,
+        "tools": true
+      },
+      "quarantined": false,
+      "fixed": true
+    }
+  ],
+  "combos": [
+    {
+      "id": "5fac6168-6fa7-4379-afa8-c6d6963e6b44",
+      "name": "getel-deepseek",
+      "type": "smart",
+      "models": [
+        "vycea-deepseek-v4.1-flash-1214",
+        "infer-inferdex/deepseek-v4.1-flash-1214-eco",
+        "bqian-deepseek-v4.1-flash-1214",
+        "sandb-deepseek/deepseek-v4.1-flash-1214:free",
+        "banso-deepseek-v4.1-flash-1214",
+        "megas-deepseek-v4.1-flash",
+        "freem-deepseek-v4.1-flash",
+        "infera-deepseek-v4.1-flash",
+        "openl-openllm/deepseek/deepseek-v4.1-flash",
+        "numes-deepseek/deepseek-v4.1-flash:free",
+        "100mi-deepseek-v4.1-flash-free",
+        "frea-deepseek-v4.1-flash-free",
+        "orcar-deepseek/deepseek-v4.1-flash-free",
+        "coa-deepseek-v4-1-flash-1017",
+        "banso-deepseek-v4.1-flash-1017",
+        "radox-deepseek-v4-flash-0731",
+        "bazaa-deepseek-v4-flash-0731free",
+        "orcar-deepseek/deepseek-v4-flash-free",
+        "bazaa-deepseek/deepseek-v4-flash-0731free:free"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "db2f9b55-1d35-4d21-8ba8-c9462a4ce339",
+      "name": "getel-glm",
+      "type": "smart",
+      "models": [
+        "bqian-glm-5.4",
+        "night-glm-5.3-flash-free",
+        "aihub-coding-glm-5.1-free",
+        "orcar-z-ai/glm-5.3-flash-free",
+        "aihub-coding-glm-5-turbo-free",
+        "frea-glm-5.3-flash-free",
+        "aihub-coding-glm-5-free",
+        "openr-z-ai/glm-5.3:free",
+        "kenar-glm-4-7-flash:free",
+        "aihub-glm-4.7-flash-free",
+        "banso-glm-5.4",
+        "aihub-coding-glm-4.6-free"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "6e523d91-d4da-40c1-9cef-50be89b38a9f",
+      "name": "getel-qwen",
+      "type": "smart",
+      "models": [
+        "inferw-qwen/qwen4-35b-a3b-uncensored",
+        "hcnse-qwen3.8-flash-next",
+        "bazaa-qwen/qwen3.7-flash:free",
+        "openl-openllm/qwen/qwen3.7-plus",
+        "aihub-qwen3.6-plus-preview-free",
+        "frea-ovh-free/qwen3.5-397b-a17b",
+        "anyro-qwen/qwen2.5-coder-32b-instruct",
+        "banso-qwen4-max"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "083d0052-6852-45ec-bbc3-a5224f127c4f",
+      "name": "getel-nemotron",
+      "type": "smart",
+      "models": [
+        "openr-nvidia/nemotron-3-ultra-550b-a55b:free",
+        "reque-nvidia/nemotron-3-ultra-550b-a55b",
+        "nvidi-nvidia/nemotron-3-ultra-550b-a55b",
+        "anyro-nvidia/nemotron-3-ultra-550b-a55b",
+        "aihub-nemotron-3-ultra-550b-a55b-free",
+        "frea-nvidia/nemotron-3-ultra-550b-a55b:free",
+        "naga-nvidia/nemotron-3-ultra-550b-a55b:free",
+        "anymo-am/nemotron-3-ultra-550b-a55b",
+        "autor-nemotron-3-ultra",
+        "openr-nvidia/nemotron-3.5-lightning:free",
+        "reque-nvidia/nemotron-3.5-lightning-30b-a3b",
+        "nvidi-nvidia/nemotron-3.5-lightning-30b-a3b",
+        "aihub-nemotron-3.5-lightning-free",
+        "bazaa-nemotron-3.5-lightning-free",
+        "frea-nvidia/nemotron-3.5-lightning:free",
+        "bazaa-nvidia/nemotron-3.5-lightning-free:free",
+        "aihub-nemotron-3-nano-omni-30b-a3b-reasoning-free",
+        "frea-nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "083d8b0b-b1a8-4520-b363-e85561a50028",
+      "name": "getel-minimax",
+      "type": "smart",
+      "models": [
+        "bqian-minimax-m4",
+        "anyro-minimax/minimax-m3.1-flash",
+        "aihub-coding-minimax-m3-free",
+        "apine-free/minimax-m3.1-flash",
+        "aihub-coding-minimax-m2.7-free",
+        "nvidi-minimaxai/minimax-m3.1-flash",
+        "aihub-coding-minimax-m2.5-free",
+        "banso-minimax-m4",
+        "aihub-coding-minimax-m2-free"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "d26c172d-c80b-4739-83e6-309977868840",
+      "name": "getel-mistral",
+      "type": "smart",
+      "models": [
+        "mist-mistral-medium-latest",
+        "xkiro-mistralai/mistral-medium-3.5",
+        "mist-mistral-code-latest",
+        "xkiro-mistralai/codestral-2508",
+        "mist-codestral-latest",
+        "xkiro-mistralai/mistral-small-2603",
+        "mist-magistral-small-latest",
+        "frea-free.ai.id/mistral-5-nano-abliterated-free",
+        "mist-mistral-small-latest"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "924b3768-ae6a-43b0-9b91-3f655828a629",
+      "name": "getel-mimo",
+      "type": "smart",
+      "models": [
+        "frea-mimo-v2.6-flash-free",
+        "aihub-xiaomi-mimo-v2.6-flash-free",
+        "apine-free/mimo-v2.6-pro",
+        "aihub-xiaomi-mimo-v2.6-pro-free",
+        "megas-deepseek-v4.1-flash"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "45f42a02-0f24-48b2-945f-2f1f8ddebcba",
+      "name": "getel-hy",
+      "type": "smart",
+      "models": [
+        "apmix-hy4.1-flash-free",
+        "apine-free/hy4",
+        "orcar-tencent/hy4-preview-free",
+        "apine-free/hy4-flash",
+        "frea-hy4-flash-free",
+        "orcar-tencent/hy3-free"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "e6d0f901-5c4c-4c0c-9baf-91a7ba699107",
+      "name": "getel-vision",
+      "type": "vision",
+      "models": [
+        "qrono-claude-haiku-5.5",
+        "coher-command-a-vision-07-2025",
+        "banso-gemini-4-carbon",
+        "naga-google/gemini-2.5-flash:free",
+        "banso-gemini-4-neon",
+        "anyro-nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "nvidi-nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "typho-typhoon-ocr-v2",
+        "aihub-nemotron-3.5-super-vl-free",
+        "typho-typhoon-ocr-preview",
+        "frea-nvidia/nemotron-3.5-super-vl:free",
+        "typho-typhoon-ocr",
+        "naga-nvidia/nemotron-3.5-super-vl:free",
+        "typho-typhoon-ocr-v1.5",
+        "openr-nvidia/nemotron-3.5-super-vl:free"
+      ],
+      "active": true,
+      "interceptor": true,
+      "fixed": true
+    },
+    {
+      "id": "ede4ef9b-182d-4df6-af8b-6ac815758199",
+      "name": "getel-flash",
+      "type": "smart",
+      "models": [
+        "vycea-deepseek-v4.1-flash-1214",
+        "agnes-3.0-flash",
+        "night-glm-5.3-flash-free",
+        "megas-deepseek-v4.1-flash",
+        "apmix-hy4.1-flash-free",
+        "anyro-minimax/minimax-m3.1-flash",
+        "hcnse-qwen3.8-flash-next",
+        "bazaa-qwen/qwen3.7-flash:free",
+        "aihub-xiaomi-mimo-v2.6-flash-free",
+        "frea-mimo-v2.6-flash-free",
+        "apine-free/hy4-flash",
+        "frea-hy4-flash-free",
+        "orcar-z-ai/glm-5.3-flash-free",
+        "frea-glm-5.3-flash-free",
+        "nvidi-minimaxai/minimax-m3.1-flash",
+        "apine-free/minimax-m3.1-flash",
+        "coa-deepseek-v4-1-flash-1017",
+        "100mi-deepseek-v4.1-flash-free",
+        "freem-deepseek-v4.1-flash",
+        "openl-openllm/deepseek/deepseek-v4.1-flash",
+        "nara-agnes-2.5-flash",
+        "naga-google/gemini-2.5-flash:free"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "84998b0e-c645-4726-be62-29474d89d91d",
+      "name": "getel-auto",
+      "type": "smart",
+      "models": [
+        "xingc-gpt-6.1-sol",
+        "vycea-gpt-6-luna",
+        "kado-kado",
+        "apisf-free-ai",
+        "openr-openrouter/free",
+        "megas-deepseek-v4.1-flash",
+        "inferw-qwen/qwen4-35b-a3b-uncensored",
+        "bqian-glm-5.4",
+        "agnes-2.5-pro",
+        "vycea-deepseek-v4.1-flash-1214",
+        "anymo-am/free",
+        "bazaa-auto:free",
+        "frea-kilo-auto/free",
+        "openad-auto-free",
+        "orcar-orcarouter/free",
+        "aihub-gemma-4-31b-it-free",
+        "frea-ovh-free/gpt-oss-120b",
+        "100mi-jev-1.13-free",
+        "anyap-recursive/flint-v1.0:free",
+        "openr-recursive/flint-v1.1:free",
+        "anymo-am/laguna-xs-2.1",
+        "inta-intern-latest",
+        "frea-ovh-free/meta-llama-3_3-70b-instruct",
+        "autor-nemotron-3-ultra"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "bab5f7d2-f721-49dc-b394-c14b2a9076e1",
+      "name": "getel-deepseek-1214",
+      "type": "smart",
+      "models": [
+        "vycea-deepseek-v4.1-flash-1214",
+        "infer-inferdex/deepseek-v4.1-flash-1214-eco",
+        "bqian-deepseek-v4.1-flash-1214",
+        "sandb-deepseek/deepseek-v4.1-flash-1214:free",
+        "banso-deepseek-v4.1-flash-1214",
+        "megas-deepseek-v4.1-flash"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "8e594199-d045-4710-b2e3-4e3a13e5a890",
+      "name": "getel-deepseek-4.1",
+      "type": "smart",
+      "models": [
+        "megas-deepseek-v4.1-flash",
+        "freem-deepseek-v4.1-flash",
+        "infera-deepseek-v4.1-flash",
+        "openl-openllm/deepseek/deepseek-v4.1-flash",
+        "numes-deepseek/deepseek-v4.1-flash:free",
+        "100mi-deepseek-v4.1-flash-free",
+        "frea-deepseek-v4.1-flash-free",
+        "orcar-deepseek/deepseek-v4.1-flash-free",
+        "coa-deepseek-v4-1-flash-1017"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "f21e35b4-2bca-462a-8460-c27b97437641",
+      "name": "getel-glm-5.3",
+      "type": "smart",
+      "models": [
+        "night-glm-5.3-flash-free",
+        "orcar-z-ai/glm-5.3-flash-free",
+        "frea-glm-5.3-flash-free",
+        "openr-z-ai/glm-5.3:free",
+        "bqian-glm-5.4"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "1314dd37-cd0a-4394-a801-0cd2044085aa",
+      "name": "getel-qwen4",
+      "type": "smart",
+      "models": [
+        "inferw-qwen/qwen4-35b-a3b-uncensored",
+        "banso-qwen4-max",
+        "hcnse-qwen3.8-flash-next"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "63ac8232-6936-44b1-9596-8dbdaf0f9c39",
+      "name": "getel-gpt",
+      "type": "smart",
+      "models": [
+        "xingc-gpt-6.1-sol",
+        "vycea-gpt-6-luna",
+        "banso-gpt-6.3-astra",
+        "frea-ovh-free/gpt-oss-120b",
+        "banso-gpt-6.2-sol",
+        "anymo-am/gpt-oss-20b"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "90e43e3f-a241-470d-944a-d4ffeabb46ad",
+      "name": "getel-claude",
+      "type": "smart",
+      "models": [
+        "qrono-claude-haiku-5.5",
+        "banso-claude-opus-5.6",
+        "megas-deepseek-v4.1-flash",
+        "banso-claude-opus-5.5",
+        "vycea-gpt-6-luna",
+        "banso-claude-fable-5.2"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "b8a99d25-6f25-4e6f-b42c-3e94787f151b",
+      "name": "getel-kimi",
+      "type": "smart",
+      "models": [
+        "banso-kimi-k3.1-pro",
+        "megas-deepseek-v4.1-flash"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "c7d1c44d-55e5-4c3f-baa2-0ad063007a05",
+      "name": "getel-gemini",
+      "type": "smart",
+      "models": [
+        "banso-gemini-4-carbon",
+        "naga-google/gemini-2.5-flash:free",
+        "banso-gemini-4-neon"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "9094b905-8807-497f-a491-d0a88b93cbef",
+      "name": "getel-agnes",
+      "type": "smart",
+      "models": [
+        "agnes-3.0-flash",
+        "nara-agnes-2.5-flash",
+        "agnes-2.5-pro"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "620232e6-15bd-4cae-9de1-074edd2efb4a",
+      "name": "getel-gemma",
+      "type": "smart",
+      "models": [
+        "aihub-gemma-4-31b-it-free",
+        "openr-google/gemma-4-31b-it:free",
+        "aihub-gemma-4-26b-a4b-it-free",
+        "openr-google/gemma-4-26b-a4b-it:free",
+        "megas-deepseek-v4.1-flash"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "d0764225-1637-438f-a776-b2e40a7d0566",
+      "name": "getel-codigo",
+      "type": "smart",
+      "models": [
+        "xingc-gpt-6.1-sol",
+        "vycea-gpt-6-luna",
+        "kado-kado",
+        "megas-deepseek-v4.1-flash",
+        "inferw-qwen/qwen4-35b-a3b-uncensored",
+        "mist-mistral-code-latest",
+        "aihub-north-mini-code-free",
+        "mist-codestral-latest",
+        "naga-cohere/north-mini-code:free",
+        "anyro-qwen/qwen2.5-coder-32b-instruct",
+        "vycea-deepseek-v4.1-flash-1214"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    },
+    {
+      "id": "662a15e3-d4da-4704-953c-4e0f67d452d8",
+      "name": "getel-uncensored",
+      "type": "smart",
+      "models": [
+        "inferw-qwen/qwen4-35b-a3b-uncensored",
+        "megas-deepseek-v4.1-flash"
+      ],
+      "active": true,
+      "interceptor": false,
+      "fixed": true
+    }
+  ]
+}
