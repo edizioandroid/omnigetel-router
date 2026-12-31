@@ -64,7 +64,19 @@ You are not limited to the bundled catalog:
 - npm or Bun for installing dependencies.
 - Your own API keys for the providers you want to enable.
 
-## Quick start
+## Install on Windows (one command)
+
+On a Windows PC or Windows VPS, open **PowerShell** and paste one line — the installer checks/installs Node.js 22+ (via winget), downloads the current version from GitHub, builds, starts the server, and opens the panel in your browser:
+
+```powershell
+irm https://raw.githubusercontent.com/edizioandroid/omnigetel-router/main/install.ps1 | iex
+```
+
+It installs to `%USERPROFILE%\OmniGetelRouter` without administrator rights, creates a desktop shortcut, and the panel opens at `http://127.0.0.1:3000` (first login `admin` / `admin123` — change the password right away). Running the installer again later updates the code while **preserving your `data` folder (database, keys, settings) and your `.env`**. Prefer a file? Download `install.ps1` from this repository and run `powershell -ExecutionPolicy Bypass -File .\install.ps1` (options: `-Port 8080`, `-InstallDir D:\OmniGetel`).
+
+The panel binds to `127.0.0.1` only. On a VPS, do not expose that port directly: put it behind an HTTPS reverse proxy and set `PUBLIC_ORIGIN=https://your-domain` plus `COOKIE_SECURE=1` in `.env`.
+
+## Quick start (manual, any OS)
 
 ```bash
 npm install
