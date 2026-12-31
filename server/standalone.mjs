@@ -11,7 +11,7 @@
  */
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
-import { extname, join, normalize, resolve } from "node:path";
+import { extname, join, normalize, resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 import { createApiHandler } from "./api.mjs";
 
@@ -97,7 +97,9 @@ async function serveStatic(pathname, res) {
   } catch {
     return false;
   }
-  if (file !== publicDir && !file.startsWith(publicDir + "/")) return false;
+  // Use the OS separator: on Windows paths use "\", so a hardcoded "/"
+  // here rejects every asset and the panel renders unstyled and stuck.
+  if (file !== publicDir && !file.startsWith(publicDir + sep)) return false;
   try {
     const content = await readFile(file);
     res.setHeader("Content-Type", MIME[extname(file).toLowerCase()] || "application/octet-stream");
